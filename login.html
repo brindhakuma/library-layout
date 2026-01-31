@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/Screenshot 2026-01-30 122352.png">
+        <span>Books World</span>
+    </div>
+
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="#">Books</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="login-btn">Login</a>
+    </nav>
+  </header>
+
+<div class="logs">
+ <div class="login-container">
+
+    <h1>Welcome Back</h1>
+
+    <!-- Email -->
+    <div class="input-group">
+      <label>Email/User ID</label>
+      <input type="text" id="email" placeholder="Enter your email or user ID">
+    </div>
+
+    <!-- Password -->
+    <div class="input-group">
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter your password">
+    </div>
+
+    <!-- Role Buttons -->
+    <div class="role-buttons">
+      <button class="role active">Student</button>
+      <button class="role">Librarian</button>
+    </div>
+
+    <!-- Login Button -->
+    <button class="login-btn" onclick="login()">Login</button>
+
+    <!-- Register -->
+    <p class="register-text">
+      New user? <a href="#">Register</a>
+    </p>
+
+  </div>
+
+</div>
+
+
+
+ <footer class="footer">
+
+    <div class="footer-col">
+        
+      <h3><img src="images/Screenshot 2026-01-30 122352.png"> Books World</h3>
+      <a href="#">Home</a>
+      <a href="#">Books</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Support</h3>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Address</h3>
+      <p>45, West Street, Chennai</p>
+      <p>3rd Floor, Tamil Nadu - 600001</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Email</h3>
+      <p>payment1234@gmail.com</p>
+
+      <h3>Social</h3>
+      <div class="icons">
+        <img src="images/Screenshot 2026-01-30 123623.png">
+        <img src="images/Screenshot 2026-01-30 123629.png">
+        <img src="images/Screenshot 2026-01-30 123635.png">
+        <img src="images/Screenshot 2026-01-30 123642.png">
+      </div>
+    </div>
+
+  </footer>
+ <div class="copyright">
+    © 2024 Academic Library. All rights reserved.
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+ <div class="copyright">
+    © 2024 Academic Library. All rights reserved.
+ </div>
+ <script>
+  function login() {
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    // Simple validation
+    if(email === "" || password === "") {
+      alert("Please enter email and password");
+      return;
+    }
+
+    // For now, redirect to home page (home.html)
+    // You can replace this with proper authentication later
+    window.location.href = "welcome.html";
+  }
+ </script>
+</body>
+</html>
